@@ -16,7 +16,7 @@ Feel Free To Check Out My Resume
 
 | Resume | LinkedIn | Email |
 | :---: | :---: | :---: |
-| [<img height="30" src="./icons/cv.svg">](https://drive.google.com/file/d/1HB4J35BVa93_kwP1BfJf_R1m-RumOmYW/view?usp=sharing) | [<img height="30" src="./icons/linkedin.svg">](https://www.linkedin.com/in/mostafa--aboelmagd/) | [<img height="30" src="./icons/gmail.svg">](mailto:mostafaaboelmagd01@gmail.com) |
+| [<img height="30" src="./icons/cv.svg">](https://drive.google.com/file/d/1ojDsl0i2EBl5AnURZImJvIMqiQRo2s7O/view?usp=sharing) | [<img height="30" src="./icons/linkedin.svg">](https://www.linkedin.com/in/mostafa--aboelmagd/) | [<img height="30" src="./icons/gmail.svg">](mailto:mostafaaboelmagd01@gmail.com) |
 
 </div>
 
